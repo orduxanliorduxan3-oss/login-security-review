@@ -1,0 +1,5 @@
+Flask>=3.0,<4
+Werkzeug>=3.0,<4
+itsdangerous>=2.1
+cryptography>=42   # python secure/app.py üçün self-signed (adhoc) HTTPS
+pytest>=8
