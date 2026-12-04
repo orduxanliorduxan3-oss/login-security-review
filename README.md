@@ -30,7 +30,7 @@ Məqsəd hücum etmək deyil — login səhifəsində tipik zəiflikləri görm�
 ### Quraşdırma
 
 ```bash
-git clone https://github.com/<istifadeci>/login-security-review.git
+git clone https://github.com/orduxanliorduxan3-oss/login-security-review.git
 cd login-security-review
 python -m venv .venv
 source .venv/bin/activate          # Windows: .venv\Scripts\activate
